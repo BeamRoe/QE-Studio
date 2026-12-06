@@ -1,0 +1,24 @@
+name: pharma-qe-s2-investigation-plan
+description: 根本原因调查·调查方案：目的/范围/内容三段式，含原因识别与确认方法设计。 触发词：调查方案、起草调查方案、制定调查方案、根本原因调查方案、确认方法设计、原因识别。非事件入口，由 S1 出口或编排器分派后执行。
+version: 1.3.0
+author: Hermes
+license: MIT
+trigger_keywords:
+  - "调查方案"
+  - "起草调查方案"
+  - "制定调查方案"
+  - "根本原因调查方案"
+  - "确认方法设计"
+  - "调查实验设计"
+  - "原因识别"
+metadata:
+  hermes:
+    tags:
+    - 质量事件
+    - 流程S2a
+    - 调查方案
+    - 根本原因调查
+    related_skills:
+    - pharma-qe-s1-initial-triage
+    - pharma-qe-s2-investigation-report
+    - pharma-defect-response

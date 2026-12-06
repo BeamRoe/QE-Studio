@@ -1,0 +1,14 @@
+{
+  "name": "qe-studio",
+  "productName": "QE Studio 质量事件调查主链",
+  "version": "1.9.6",
+  "description": "质量事件调查主链 S0-S6 桌面端（Windows x64 免安装）",
+  "main": "main.js",
+  "author": "QE Studio",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build:renderer": "python ../build.py --app"
+  }
+}

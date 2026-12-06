@@ -1,0 +1,13 @@
+name: oos-investigation-review
+description: 审核端（非事件入口）：C 式审核已起草的 QC 报告与调查报告——报告质量、逻辑合规性、8 维 D0–D7。事件调查入口见 pharma-qe-orchestrator。 触发词：审核报告、报告审核、审核调查报告、审核这份报告、C 式审核、报告质量审核、终审。仅在已有报告要审时进入；新发生的事件描述请走 pharma-qe-orchestrator。
+version: 0.7.0
+author: Hermes
+trigger_keywords:
+  - "审核报告"
+  - "报告审核"
+  - "审核调查报告"
+  - "审核这份报告"
+  - "C式审核"
+  - "报告质量审核"
+  - "终审"
+metadata.hermes.tags: OOS, Investigation, Quality Event, Root Cause, CAPA, Narrative Logic, Multi-Type

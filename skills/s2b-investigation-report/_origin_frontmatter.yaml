@@ -1,0 +1,26 @@
+name: pharma-qe-s2-investigation-report
+description: 根本原因调查·调查报告：直接成文，含方案执行结果、根本原因、影响评估与CAPA。 触发词：调查报告、根本原因调查、起草调查报告、调查结果汇总、原因分析报告。非事件入口，由 S2a 调查方案出口或编排器分派后执行。
+version: 1.2.0
+author: Hermes
+license: MIT
+trigger_keywords:
+  - "调查报告"
+  - "根本原因调查"
+  - "起草调查报告"
+  - "调查结果汇总"
+  - "评估结论"
+  - "原因分析报告"
+metadata:
+  hermes:
+    tags:
+    - 质量事件
+    - 流程S2b
+    - 调查报告
+    - 根本原因
+    - 影响评估
+    - CAPA
+    related_skills:
+    - pharma-qe-s2-investigation-plan
+    - pharma-qe-s1-initial-triage
+    - pharma-defect-response
+    - pharma-oos-investigation-review

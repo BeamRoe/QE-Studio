@@ -1,0 +1,26 @@
+name: pharma-qe-s4-capa
+description: CAPA：纠正针对事件本身、预防针对根本原因；五维评估 + 核查计划。 触发词：CAPA、CAPA 评估、纠正措施、预防措施、纠正与预防、措施制定、有效性验证计划。非事件入口，由 S3 风险评估出口或编排器分派后执行。
+version: 2.1.0
+author: Hermes
+license: MIT
+trigger_keywords:
+  - "CAPA"
+  - "CAPA评估"
+  - "CAPA行不行"
+  - "纠正措施"
+  - "预防措施"
+  - "纠正与预防"
+  - "措施制定"
+  - "有效性验证计划"
+metadata:
+  hermes:
+    tags:
+    - 质量事件
+    - 流程S4
+    - CAPA
+    - 纠正措施
+    - 预防措施
+    - 有效性评估
+    related_skills:
+    - pharma-qe-s3-risk-assessment
+    - pharma-qe-s2-investigation-report

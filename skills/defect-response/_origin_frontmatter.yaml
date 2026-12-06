@@ -1,0 +1,31 @@
+name: pharma-defect-response
+description: "缺陷回复线：自检/审计/检查缺陷的事件描述→调查→8 段回复报告初稿。OOX/偏差/无效走质量事件主链。触发词：缺陷回复、偏差回复报告、OOS 回复报告、自检缺陷回复、审计缺陷回复、写缺陷报告、缺陷报告。本技能是缺陷类事件的唯一入口（由 S0 分流进入）；OOX／偏差／无效测试请走 pharma-qe-orchestrator。"
+version: 0.3.0
+trigger_keywords:
+  - "缺陷回复"
+  - "偏差回复报告"
+  - "OOS 回复报告"
+  - "自检缺陷回复"
+  - "审计缺陷回复"
+  - "写缺陷报告"
+  - "缺陷报告"
+author: Hermes
+license: MIT
+metadata:
+  hermes:
+    tags:
+    - 缺陷回复
+    - 偏差回复
+    - OOS 调查
+    - 自检缺陷
+    - 质量事件
+    - 根因
+    - CAPA
+    - ALCOA+
+    related_skills:
+    - oos-investigation-review
+    - qc-defect-analysis
+    - fda-483-analysis
+    - pharma-qe-s4-capa
+    - pharma-qe-s3-risk-assessment
+    - pharma-data-integrity-assessment

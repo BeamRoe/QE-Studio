@@ -1,0 +1,47 @@
+name: pharma-qe-s0-event-intake
+description: 质量事件调查入口 · S0 事件登记：把一句现象描述（检测结果异常／图谱与典型不符／偏差／OOX／无效测试／缺陷）登记成六要素事件描述，并分流到主链或缺陷线。 触发词：发起了一个 OOX、发起了 OOX、OOX、OOS、OOT、OOE、发起了一个偏差、无效测试、质量事件、事件描述。本技能是登记与分流节点，通常由编排器调用；已明确事件类型（OOX／OOS／OOT／OOE／偏差／无效测试／缺陷）时可直接进入。只给现象、未指明类型时先走 pharma-qe-orchestrator。
+version: 1.3.0
+author: Hermes
+license: MIT
+trigger_keywords:
+  - "发起了一个OOX"
+  - "发起了OOX"
+  - "OOX"
+  - "OOS"
+  - "OOT"
+  - "OOE"
+  - "发起了一个偏差"
+  - "偏差"
+  - "无效测试"
+  - "被提出了一条缺陷"
+  - "提出了缺陷"
+  - "自检缺陷"
+  - "审计发现"
+  - "质量事件"
+  - "事件描述"
+  - "结果超标"
+  - "超标"
+  - "超出标准"
+  - "不合格结果"
+  - "结果异常"
+  - "检验结果异常"
+  - "检测结果异常"
+  - "图谱异常"
+  - "图谱不一致"
+  - "图谱与典型图谱不一致"
+  - "与典型图谱不符"
+  - "图谱不符"
+  - "结果不符合规定"
+  - "与标准不符"
+  - "不符合规定"
+metadata:
+  hermes:
+    tags:
+    - 质量事件
+    - 流程S0
+    - 事件登记
+    - 事件描述
+    - intake
+    related_skills:
+    - pharma-defect-response
+    - pharma-qe-s1-initial-triage

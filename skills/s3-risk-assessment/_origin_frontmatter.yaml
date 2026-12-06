@@ -1,0 +1,27 @@
+name: pharma-qe-s3-risk-assessment
+description: 风险评估：两层——事件直接影响（三维+波及范围）+ 根因的体系扩展影响。 触发词：风险评估、影响评估、风险定级、波及范围、影响面评估、扩展影响、三维评估、偏差定级。非事件入口，由 S2b 调查报告出口或编排器分派后执行。
+version: 2.1.0
+author: Hermes
+license: MIT
+trigger_keywords:
+  - "风险评估"
+  - "影响评估"
+  - "风险定级"
+  - "波及范围"
+  - "影响面评估"
+  - "扩展影响"
+  - "三维评估"
+  - "偏差定级"
+  - "影响评估与定级"
+metadata:
+  hermes:
+    tags:
+    - 质量事件
+    - 流程S3
+    - 风险评估
+    - 影响评估
+    - 等级
+    related_skills:
+    - pharma-data-integrity-assessment
+    - pharma-qe-s2-investigation-report
+    - pharma-qe-s4-capa

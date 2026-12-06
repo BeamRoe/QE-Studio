@@ -1,0 +1,32 @@
+name: pharma-qe-s1-initial-triage
+description: 初步调查：Ⅰa／Ⅰb 逐项排查，判定是否已查明根本原因。 触发词：初步调查、初始调查、Ⅰa 调查、Ⅰb 调查、实验室调查、OOS 调查、排除人机料法环、无效测试调查。非事件入口，由编排器或 S0 分派后执行。
+version: 2.4.0
+author: Hermes
+license: MIT
+trigger_keywords:
+  - "初步调查"
+  - "初始调查"
+  - "Ⅰa 调查"
+  - "Ia 调查"
+  - "Ⅰb 调查"
+  - "Ib 调查"
+  - "实验室调查"
+  - "OOS 调查"
+  - "OOE 调查"
+  - "OOT 调查"
+  - "排除人机料法环"
+  - "排查人机料法环"
+  - "无效测试调查"
+metadata:
+  hermes:
+    tags:
+    - 质量事件
+    - 流程S1
+    - 初步调查
+    - Ia
+    - Ib
+    - 实验室调查
+    related_skills:
+    - pharma-qe-s0-event-intake
+    - pharma-defect-response
+    - pharma-qe-s3-risk-assessment
